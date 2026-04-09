@@ -1,0 +1,735 @@
+{
+  "keyword": "data engineer",
+  "searched_at": "2026-02-23T18:41:58.347175",
+  "count": 91,
+  "jobs": [
+    {
+      "title": "Privacy Engineer, Data Privacy Lab, Center for Effective Global Action",
+      "company": "Python.org Jobs",
+      "date_posted": "2026-02-23T18:41:58",
+      "source": "RSS: Python.org Jobs",
+      "url": "https://www.python.org/jobs/8004/",
+      "location": "Not specified"
+    },
+    {
+      "title": "Mission Software Engineer, Public Sector",
+      "company": "Scale AI",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4481921005",
+      "location": "Boston, Massachusetts ; Honolulu, HI; San Diego, CA; San Francisco, CA; St. Louis, MO; New York, NY; Washington, DC | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Backend Engineer, Data",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=6865161",
+      "location": "Canada | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Data Governance Lead",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=5922987",
+      "location": "Remote US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Engineering Manager, Data Engineering",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7551832",
+      "location": "Toronto | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Engineering Manager , Data Engineering Solutions",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7496118",
+      "location": "Bengaluru | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Financial Data Analyst, GTM",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7525282",
+      "location": "Toronto | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "F&S COE Analyst",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7597624",
+      "location": "Bengaluru | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "GTM Data Operations Lead",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7587174",
+      "location": "US-Remote, Canada-Remote | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "GTM OPs, Data Analyst",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7453163",
+      "location": "Mexico | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Software Engineer, Data & AI",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7529428",
+      "location": "Bengaluru | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Software Engineer, Product Security Data Platforms",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7545459",
+      "location": "Seattle | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Engineer, Data Engineering Solutions",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7548037",
+      "location": "Bengaluru | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Analytics Engineer",
+      "company": "Coinbase",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/7532597?gh_jid=7532597",
+      "location": "Remote - USA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer - AI Platform",
+      "company": "Datadog",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.datadoghq.com/detail/7043352/?gh_jid=7043352",
+      "location": "Paris, France; Sophia Antipolis, France | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer (MLOps) \u2013 Annotation & Evaluation",
+      "company": "Datadog",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.datadoghq.com/detail/7050512/?gh_jid=7050512",
+      "location": "Paris, France; Sophia Antipolis, France | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Machine Learning Scientist, Netskope AI Labs",
+      "company": "Netskope",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=6563578",
+      "location": "Taipei, Taiwan | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff / Sr. Staff Engineer, Copilot",
+      "company": "Netskope",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7516580",
+      "location": "Hyderabad, Telangana, India | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer (f/m/d) - Backend Development Experience",
+      "company": "ONCARE GmbH",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/oncare-gmbh/senior-data-engineer-backend-development-experience-munich-159383",
+      "location": "Munich"
+    },
+    {
+      "title": "Forward Deployed Data Engineer (TS/SCI)",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5530711004",
+      "location": "Washington DC | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Forward Deployed Engineer (TS/SCI)",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5734268004",
+      "location": "Washington, D.C. | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Forward Deployed Software Engineer (TS/SCI)",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5734269004",
+      "location": "Washington DC | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Analytics Engineer",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5753950004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Attribution Expansion",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5436836004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Data Lakehouse Infrastructure",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5181575004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Data Platform",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5687522004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Data Product",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5693836004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Graph Analytics",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5701248004",
+      "location": "Remote | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer, Data Infrastructure (RDBMS)",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5291255004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer, Data Platform",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5181574004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer, Graph Analytics",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5412012004",
+      "location": "Remote | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Analytics & BI Engineer, Finance",
+      "company": "Anthropic",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4967909008",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Analytics Data Engineer",
+      "company": "Anthropic",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4956672008",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Analytics Data Engineering Manager, Product",
+      "company": "Anthropic",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5125387008",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Incentive Compensation System Engineer",
+      "company": "Anthropic",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5042002008",
+      "location": "San Francisco, CA | New York City, NY | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "ML Infrastructure Engineer, Safeguards",
+      "company": "Anthropic",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4778843008",
+      "location": "San Francisco, CA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Recruiting Data Engineering & Analytics",
+      "company": "Anthropic",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/4886415008",
+      "location": "San Francisco, CA | Seattle, WA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff/Sr Software Engineer, Compute Capacity",
+      "company": "Anthropic",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5126702008",
+      "location": "San Francisco, CA | New York City, NY | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Engineering Manager - Tax Platform",
+      "company": "Airbnb",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/7481629?gh_jid=7481629",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, BizTech",
+      "company": "Airbnb",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/7640881?gh_jid=7640881",
+      "location": "Bangalore, India | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Software Engineer (AI Platform - AI Acceleration)",
+      "company": "Coinbase",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/7644719?gh_jid=7644719",
+      "location": "Remote - USA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "2026 - Next in Tech Summit, NORAM",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7569187",
+      "location": "Austin; New York City; Palo Alto; San Francisco; Seattle | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "2026 - Women in Tech Summit, EMEA",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7574659",
+      "location": "Dublin | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Advisory Pre-Sales Solutions Architect",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7027409",
+      "location": "Tysons | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Digital Ops Data Manager",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7534583",
+      "location": "Austin; Chicago | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Pre-Sales Solutions Architect",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7572007",
+      "location": "New York City | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Analytics Engineer I",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=6970051",
+      "location": "Gurugram | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Analyst II",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7553861",
+      "location": "Gurugram | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Product Manager, GTM",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7187739",
+      "location": "Austin; Boston; Chicago; New York City; Pittsburgh | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Pre-Sales Solutions Architect",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7547415",
+      "location": "Mexico City | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Product Manager - P&T",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7428476",
+      "location": "New York City | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Solutions Architect",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=6606599",
+      "location": "Bengaluru | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Solutions Architect (Pre-Sales)",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7368165",
+      "location": "San Francisco | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Solutions Architect (Thai Speaking)",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7196053",
+      "location": "Singapore | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Specialist, Industry Solutions",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7597249",
+      "location": "Dublin | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Solutions Architect",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7078334",
+      "location": "Berlin | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Solutions Architect, German or French Speaker",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7448861",
+      "location": "Dublin | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Solutions Architect, German speaker",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7557618",
+      "location": "Poland | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Specialist, Industry Solutions",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7591931",
+      "location": "Dublin | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff NetSuite Engineer",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7274598",
+      "location": "Palo Alto | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Product Manager - Tax/Treasury",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7484738",
+      "location": "New York City; Palo Alto; San Francisco | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Strategic Core Senior Analyst - Competitive Intelligence",
+      "company": "MongoDB",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7477052",
+      "location": "Dublin | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Data Engineer, Analytics",
+      "company": "Discord",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8371252002",
+      "location": "San Francisco Bay Area | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Analytics",
+      "company": "Discord",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8373431002",
+      "location": "San Francisco Bay Area | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Belden: Solution Consultant - Data Engineering, Remote US",
+      "company": "Belden",
+      "date_posted": "2026-02-20T12:00:00",
+      "source": "RSS: WeWorkRemotely (All Jobs)",
+      "url": "https://weworkremotely.com/remote-jobs/belden-solution-consultant-data-engineering-remote-us",
+      "location": "Anywhere in the World"
+    },
+    {
+      "title": "Staff Software Engineer, Guest & Host",
+      "company": "Airbnb",
+      "date_posted": "2026-02-19T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/7373734?gh_jid=7373734",
+      "location": "Remote, USA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Quantitative Risk Modeling Manager",
+      "company": "Coinbase",
+      "date_posted": "2026-02-19T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/7612805?gh_jid=7612805",
+      "location": "Remote - USA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Manager, Analytics Engineering",
+      "company": "Coinbase",
+      "date_posted": "2026-02-19T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/7551227?gh_jid=7551227",
+      "location": "Remote - USA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Backend and Data Engineer, Telematics",
+      "company": "Lyft",
+      "date_posted": "2026-02-19T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/7888101002?gh_jid=7888101002",
+      "location": "Toronto, Canada | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Principal Analyst - Marketing Insights & Analytics",
+      "company": "Gusto",
+      "date_posted": "2026-02-19T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/gusto/jobs/7569844",
+      "location": "Denver, CO;San Francisco, CA;New York, NY;Las Vegas, NV;Atlanta, GA;Phoenix, AZ | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Sr. Software Engineer, Data Platform",
+      "company": "Netskope",
+      "date_posted": "2026-02-19T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7316510",
+      "location": "India | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Mendix: Enterprise Account Executive \u2013 Mendix + RapidMiner  - Automotive",
+      "company": "Mendix",
+      "date_posted": "2026-02-19T12:00:00",
+      "source": "RSS: WeWorkRemotely (All Jobs)",
+      "url": "https://weworkremotely.com/remote-jobs/mendix-enterprise-account-executive-mendix-rapidminer-automotive",
+      "location": "Massachusetts"
+    },
+    {
+      "title": "Senior Manager, Compliance Product Data",
+      "company": "Coinbase",
+      "date_posted": "2026-02-18T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/7597078?gh_jid=7597078",
+      "location": "Remote - USA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer - Ads",
+      "company": "Discord",
+      "date_posted": "2026-02-18T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8396701002",
+      "location": "San Francisco Bay Area | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Machine Learning SWE Infra",
+      "company": "Waymo",
+      "date_posted": "2026-02-18T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=7438635",
+      "location": "Mountain View, CA, USA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Data Analytics Lead",
+      "company": "Flexport",
+      "date_posted": "2026-02-18T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://boards.greenhouse.io/flexport/jobs/7392508?gh_jid=7392508",
+      "location": "Shanghai, Shanghai, China | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "BHFT: Market Data Engineering Manager",
+      "company": "BHFT",
+      "date_posted": "2026-02-18T12:00:00",
+      "source": "RSS: WeWorkRemotely (All Jobs)",
+      "url": "https://weworkremotely.com/remote-jobs/bhft-market-data-engineering-manager",
+      "location": "Anywhere in the World"
+    },
+    {
+      "title": "Staff Analytics Engineer",
+      "company": "Coinbase",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/7060033?gh_jid=7060033",
+      "location": "Remote - USA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer, Perception ML Data",
+      "company": "Nuro",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://nuro.ai/careersitem?gh_jid=7389868",
+      "location": "Mountain View, California (HQ) | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer, Data Platform",
+      "company": "Verkada",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4129305007",
+      "location": "San Mateo, CA United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Software Engineer - Fleet Management",
+      "company": "Verkada",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4135093007",
+      "location": "San Mateo, CA United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Sr. Director/VP of Enterprise Data",
+      "company": "Verkada",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/verkada/jobs/4910581007",
+      "location": "San Mateo, CA United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Sr. Software Engineer, Data Engineering",
+      "company": "Netskope",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=6083893",
+      "location": "Taipei, Taiwan | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Sr. Software Engineer, DEM",
+      "company": "Netskope",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=6447469",
+      "location": "India | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Sr. Staff Engineer, SASE Engineering",
+      "company": "Netskope",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7461804",
+      "location": "Spain | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Engineer, Digital Experience Management",
+      "company": "Netskope",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=6407037",
+      "location": "Brazil | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff / Sr. Staff Engineer, Agentic AI",
+      "company": "Netskope",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7341248",
+      "location": "Bengaluru, Karnataka, India | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Talent Acquisition Partner - Contractor",
+      "company": "Netskope",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=7490732",
+      "location": "Saint Louis, Missouri, United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Talent Acquisition Partner, Engineering (Direct Contract)",
+      "company": "Netskope",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=6346104",
+      "location": "Bengaluru, Karnataka, India | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Soltech: MDM Data Engineer",
+      "company": "Soltech",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "RSS: WeWorkRemotely (Backend)",
+      "url": "https://weworkremotely.com/remote-jobs/soltech-mdm-data-engineer",
+      "location": "Anywhere in the World"
+    },
+    {
+      "title": "Public Partnerships: Data Engineer",
+      "company": "Public Partnerships",
+      "date_posted": "2026-02-17T12:00:00",
+      "source": "RSS: WeWorkRemotely (Management & Finance)",
+      "url": "https://weworkremotely.com/remote-jobs/public-partnerships-data-engineer",
+      "location": "New York"
+    }
+  ]
+}

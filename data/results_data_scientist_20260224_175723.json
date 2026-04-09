@@ -1,0 +1,639 @@
+{
+  "keyword": "data scientist",
+  "searched_at": "2026-02-24T17:57:23.317394",
+  "count": 79,
+  "jobs": [
+    {
+      "title": "Junior Full Stack Developer, Patrick J. McGovern Foundation",
+      "company": "Python.org Jobs",
+      "date_posted": "2026-02-24T17:57:23",
+      "source": "RSS: Python.org Jobs",
+      "url": "https://www.python.org/jobs/8031/",
+      "location": "Not specified"
+    },
+    {
+      "title": "Research Engineer, Frontier Red Team (Hardware Lead)",
+      "company": "Anthropic",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5067098008",
+      "location": "San Francisco, CA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Research Engineer / Scientist, Frontier Red Team (Cyber)",
+      "company": "Anthropic",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5076477008",
+      "location": "San Francisco, CA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Research Scientist, Frontier Red Team (Emerging Risks)",
+      "company": "Anthropic",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5103788008",
+      "location": "San Francisco, CA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Software Engineer, Account Abuse",
+      "company": "Anthropic",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5123039008",
+      "location": "San Francisco, CA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "HR Data Analyst, Fixed Term Contract",
+      "company": "Google DeepMind",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/deepmind/jobs/7649738",
+      "location": "Mountain View, California, US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Research Engineer, GenMedia",
+      "company": "Google DeepMind",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/deepmind/jobs/7288535",
+      "location": "Mountain View, California, US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Research Engineer, Multimodal Generative AI (Image/Video)",
+      "company": "Google DeepMind",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/deepmind/jobs/7339604",
+      "location": "Kirkland, Washington, US; Seattle, Washington, US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Research Engineer, Strategic Initiatives, Multimedia",
+      "company": "Google DeepMind",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/deepmind/jobs/7618757",
+      "location": "London, UK | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Research Scientist, Autonomous Agents \u2014 Reward Modelling",
+      "company": "Google DeepMind",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/deepmind/jobs/7627676",
+      "location": "London, UK | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff AI Product Designer, GeminiApp Device Experience, Glasses",
+      "company": "Google DeepMind",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/deepmind/jobs/7651945",
+      "location": "Mountain View, California, US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Machine Learning Engineer, Relevance and Personalization",
+      "company": "Airbnb",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/7258033?gh_jid=7258033",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Data Scientist II - Product Analytics",
+      "company": "Coinbase",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/7644362?gh_jid=7644362",
+      "location": "Remote - UK | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Manager I, Engineering - AI Platform - Training & Serving",
+      "company": "Datadog",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.datadoghq.com/detail/7529852/?gh_jid=7529852",
+      "location": "Paris, France | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Manager II, Engineering - AI Platform Training, Serving and Storage",
+      "company": "Datadog",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.datadoghq.com/detail/7520030/?gh_jid=7520030",
+      "location": "Paris, France | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Manager II, Engineering - Applied AI (NorAm)",
+      "company": "Datadog",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.datadoghq.com/detail/7650238/?gh_jid=7650238",
+      "location": "New York, New York, USA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer, AI Platform - Evaluation & Annotation",
+      "company": "Datadog",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.datadoghq.com/detail/7050512/?gh_jid=7050512",
+      "location": "Paris, France; Sophia Antipolis, France | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Product Manager, Segments",
+      "company": "Lyft",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8431694002?gh_jid=8431694002",
+      "location": "San Francisco, CA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Engineering Manager, Ads Formats",
+      "company": "Discord",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8101770002",
+      "location": "San Francisco Bay Area or Remote (U.S.) | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Scientist, Analytics - Ads Product",
+      "company": "Discord",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8436008002",
+      "location": "San Francisco Bay Area | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Software Engineer, New Gaming Features",
+      "company": "Discord",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8244749002",
+      "location": "San Francisco Bay Area or Remote (U.S.) | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Software Engineer, Player Experience",
+      "company": "Discord",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8337817002",
+      "location": "San Francisco Bay Area or Remote (U.S.) | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Software Engineer, Product Backend (2-8 YOE)",
+      "company": "Airtable",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/airtable/jobs/7845291002",
+      "location": "San Francisco, CA; New York, NY; Remote (Seattle, WA only) | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Software Engineer, Product Backend (8+ YOE)",
+      "company": "Airtable",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/airtable/jobs/7845287002",
+      "location": "San Francisco, CA; Remote (Seattle, WA only) | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Software Engineer, Product Frontend (2-8 YOE)",
+      "company": "Airtable",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/airtable/jobs/7845265002",
+      "location": "San Francisco, CA; New York, NY; Remote (Seattle, WA only) | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Research Scientist, RL for Autonomous Planning & World Modeling",
+      "company": "Waymo",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.withwaymo.com/jobs?gh_jid=7469425",
+      "location": "Mountain View, CA, USA; Remote US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Materials Scientist",
+      "company": "Formlabs",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.formlabs.com/job/7652006/apply/?gh_jid=7652006",
+      "location": "Somerville, MA"
+    },
+    {
+      "title": "Materials Scientist - Photopolymer Development",
+      "company": "Formlabs",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.formlabs.com/job/7652011/apply/?gh_jid=7652011",
+      "location": "Somerville, MA"
+    },
+    {
+      "title": "Senior Materials Scientist",
+      "company": "Formlabs",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.formlabs.com/job/7652029/apply/?gh_jid=7652029",
+      "location": "Somerville, MA"
+    },
+    {
+      "title": "Senior SLS Materials Scientist",
+      "company": "Formlabs",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.formlabs.com/job/7652057/apply/?gh_jid=7652057",
+      "location": "Boston, MA"
+    },
+    {
+      "title": "SLS Materials Scientist",
+      "company": "Formlabs",
+      "date_posted": "2026-02-24T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.formlabs.com/job/7652063/apply/?gh_jid=7652063",
+      "location": "Somerville, MA"
+    },
+    {
+      "title": "Enterprise Account Executive, Life Sciences",
+      "company": "Anthropic",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5074995008",
+      "location": "New York City, NY | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Manager, Technical Program Management, AI Studio and Gemini API",
+      "company": "Google DeepMind",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/deepmind/jobs/7645630",
+      "location": "Mountain View, California, US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff AI Product Designer, GeminiApp Device Experience",
+      "company": "Google DeepMind",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/deepmind/jobs/7580328",
+      "location": "Mountain View, California, US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff AI Product Designer, Gemini Assistant",
+      "company": "Google DeepMind",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/deepmind/jobs/7561947",
+      "location": "Mountain View, California, US; New York City, New York, US; Seattle, Washington, US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Technical Program Manager, AI Studio",
+      "company": "Google DeepMind",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/deepmind/jobs/7645641",
+      "location": "Mountain View, California, US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=5416444",
+      "location": "Canada | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Data Analyst, Intern (Master's degree)",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7285986",
+      "location": "Toronto, Ontario, Canada | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Data Science Manager",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7644403",
+      "location": "Seattle, WA OR New York, NY OR Remote North America | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Data Scientist",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7357460",
+      "location": "Toronto | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Data Scientist, EMEA",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7516102",
+      "location": "London | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "PhD Data Scientist, Intern",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7285974",
+      "location": "Toronto, Ontario, Canada | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Product Designer",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7568117",
+      "location": "US / Canada | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Product Manager, Payments Intelligence",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7580706",
+      "location": "US | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Software Engineer, Data Orchestration",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7230670",
+      "location": "N/A | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Software Engineer, Internal Systems",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7543868",
+      "location": "Bengaluru, India | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Software Engineer, Machine Learning Infrastructure",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7528260",
+      "location": "Seattle, SF | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Data Scientist",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7568328",
+      "location": "N/A | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Product Designer",
+      "company": "Stripe",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://stripe.com/jobs/search?gh_jid=7536458",
+      "location": "US  | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, BizTech",
+      "company": "Airbnb",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/7640881?gh_jid=7640881",
+      "location": "Bangalore, India | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Analytics Engineer",
+      "company": "Coinbase",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.coinbase.com/careers/positions/7532597?gh_jid=7532597",
+      "location": "Remote - USA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior AI Engineer - Bits AI Security Analyst",
+      "company": "Datadog",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.datadoghq.com/detail/7553034/?gh_jid=7553034",
+      "location": "Lisbon, Portugal | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer - AI Code Gen - Agent Engineer",
+      "company": "Datadog",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.datadoghq.com/detail/7440341/?gh_jid=7440341",
+      "location": "Paris, France | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer - AI Platform",
+      "company": "Datadog",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.datadoghq.com/detail/7043352/?gh_jid=7043352",
+      "location": "Paris, France; Sophia Antipolis, France | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer (MLOps) \u2013 Serving",
+      "company": "Datadog",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://careers.datadoghq.com/detail/7050510/?gh_jid=7050510",
+      "location": "Paris, France; Sophia Antipolis, France | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Research Scientist",
+      "company": "MongoDB",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=7604302",
+      "location": "Sydney | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Product Manager, Matching & Fulfillment",
+      "company": "Lyft",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://app.careerpuck.com/job-board/lyft/job/8430532002?gh_jid=8430532002",
+      "location": "Seattle, WA | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Staff Machine Learning Scientist, Netskope AI Labs",
+      "company": "Netskope",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=6563578",
+      "location": "Taipei, Taiwan | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Sr/Staff AI Engineer",
+      "company": "BNSF Railway",
+      "date_posted": "2026-02-23T12:00:00",
+      "source": "Remotive",
+      "url": "https://remotive.com/remote-jobs/ai-ml/sr-staff-ai-engineer-2088613",
+      "location": "USA | \ud83d\udcb0 $165k - $300k"
+    },
+    {
+      "title": "Blockchain Intelligence Analyst",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/4036204004",
+      "location": "Remote | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Global Investigator - APAC",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5531210004",
+      "location": "Singapore | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Global Investigator - Federal Law Enforcement",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5621946004",
+      "location": "Washington DC Metro Area | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Global Investigator - National Security",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5495185004",
+      "location": "Washington DC Metro area | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Lead Instructor/Trainer (National Security)",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5736633004",
+      "location": "Washington DC | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Analytics Engineer",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5753950004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Attribution Expansion",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5687987004",
+      "location": "LATAM | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Data Lakehouse Infrastructure",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5181575004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Data Platform",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5687522004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Data Product",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5693836004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Engineer, Graph Analytics",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5701248004",
+      "location": "Remote | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Scientist, Advanced  Analytics",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5535746004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Scientist, Blockchain Insights",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5706619004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Scientist, Financial Services",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5679564004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Scientist, Full Stack",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5748738004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Data Scientist, NLP & Graph Analytics",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5777672004",
+      "location": "San Francisco | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Infrastructure Engineer",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5192055004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer, Data Infrastructure (RDBMS)",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5291255004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer, Data Platform",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5181574004",
+      "location": "United States | \ud83d\udfe2 Visa Sponsor"
+    },
+    {
+      "title": "Senior Software Engineer, Graph Analytics",
+      "company": "TRM Labs",
+      "date_posted": "2026-02-22T12:00:00",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/trmlabs/jobs/5412012004",
+      "location": "Remote | \ud83d\udfe2 Visa Sponsor"
+    }
+  ]
+}
